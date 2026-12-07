@@ -56,7 +56,7 @@ On university computers, work inside the folder:
 
 === "Step I: Folder Setup"
 * Download Basemap files from [here](https://elearning.gtu.ge/pluginfile.php/572869/mod_folder/content/0/Basemaps_lyr.zip?forcedownload=1)
-* დასაკორექტირებელია Download the data from [here](https://elearning.gtu.ge/pluginfile.php/572869/mod_folder/content/)
+* Download the data from [here](https://elearning.gtu.ge/pluginfile.php/572869/mod_folder/content/)
 * Create a folder using your first and last name. Follow the file naming rules provided above.
 * Inside it, create the following subfolders:  
   - Archive
