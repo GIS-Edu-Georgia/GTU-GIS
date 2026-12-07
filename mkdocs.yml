@@ -6,8 +6,6 @@ theme:
   custom_dir: overrides
   features:
     - navigation.footer
-    - navigation.instant
-    - navigation.instant.progress
     - navigation.tracking
     - navigation.path
     - navigation.indexes
@@ -66,7 +64,7 @@ repo_name: GTU GIS
 repo_url: https://github.com/ezdanapak/GTU-GIS
 edit_uri: edit/main/docs/
 
-copyright: Copyright &copy; 2026 Giorgi Kapanadze · <a href="https://gtu.qgis.ge/privacy/">კონფიდენციალურობა</a>
+copyright: Copyright &copy; 2026 Giorgi Kapanadze · <a href="https://gtu.qgis.ge/privacy/">კონფიდენციალურობა</a> · <a href="https://gtu.qgis.ge/en/privacy/">Privacy</a>
 
 extra:
   analytics:
@@ -234,4 +232,75 @@ plugins:
       # lunr trimmer strips non-Latin (Georgian) letters; stemmer is English-only
       pipeline:
         - stopWordFilter
+  - i18n:
+      # Georgian (default) + English (/en/). English page = same file with .en suffix: page.en.md
+      # If page.en.md is missing, /en/ falls back to the Georgian page.
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: ka
+          default: true
+          name: ქართული
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: "Georgian Technical University GIS course materials: lectures, lab work, QGIS, ArcGIS Pro, Google Earth, GeoLibre."
+          extra:
+            consent:
+              title: Cookies
+              description: >-
+                We use cookies for anonymous statistics (Google Analytics) to learn which materials
+                are useful. See the <a href="https://gtu.qgis.ge/en/privacy/">privacy policy</a>.
+                Analytics stays off unless you consent.
+            social:
+              - icon: fontawesome/solid/chalkboard-user
+                link: https://leqtori.gtu.ge/2026__2027/I/B/info
+                name: Lecturer portal — leqtori.gtu.ge
+              - icon: fontawesome/solid/graduation-cap
+                link: https://elearning.gtu.ge/
+                name: E-learning — elearning.gtu.ge
+              - icon: fontawesome/solid/clipboard-check
+                link: https://vici.gtu.ge/#/login
+                name: VICI — vici.gtu.ge
+              - icon: fontawesome/solid/user-gear
+                link: https://viciadmin.gtu.ge/login/login
+                name: VICI administrator — viciadmin.gtu.ge
+              - icon: fontawesome/solid/globe
+                link: https://qgis.ge/
+                name: QGIS.ge — website
+              - icon: fontawesome/brands/facebook
+                link: https://www.facebook.com/GISGEORGIA
+                name: GIS GEORGIA — Facebook
+              - icon: fontawesome/brands/youtube
+                link: https://www.youtube.com/@GISGEORGIA
+                name: GIS GEORGIA — YouTube
+              - icon: fontawesome/brands/linkedin
+                link: https://www.linkedin.com/company/gisgeorgia/
+                name: GIS GEORGIA — LinkedIn
+              - icon: fontawesome/brands/github
+                link: https://github.com/ezdanapak/GTU-GIS
+                name: GitHub — GTU GIS
+          nav_translations:
+            "მთავარი": "Home"
+            "ქვიზები": "Quizzes"
+            "სივრცითი ალგორითმები": "Spatial algorithms"
+            "შესავალი": "Introduction"
+            "LOD და Frustum culling": "LOD and frustum culling"
+            "ტაილების პირამიდა (XYZ)": "Tile pyramid (XYZ)"
+            "სივრცითი ინდექსები": "Spatial indexes"
+            "ბადეები (Z-order, Hilbert, H3)": "Grids (Z-order, Hilbert, H3)"
+            "გლობალური ბადეები (S2 და H3)": "Global grids (S2 and H3)"
+            "TIN და Delaunay": "TIN and Delaunay"
+            "Voronoi და Thiessen": "Voronoi and Thiessen"
+            "ინტერპოლაცია (IDW, Kriging)": "Interpolation (IDW, Kriging)"
+            "კონტურები (Marching squares)": "Contours (marching squares)"
+            "ხილვადობა (Viewshed)": "Viewshed"
+            "კლასტერიზაცია (DBSCAN, k-means)": "Clustering (DBSCAN, k-means)"
+            "გეომეტრიული ალგორითმები": "Geometry algorithms"
+            "პოლიგონების გადაკვეთა (overlay)": "Polygon overlay"
+            "გრაფები (Dijkstra, A*)": "Graphs (Dijkstra, A*)"
+            "პრაქტიკა (პროექტები)": "Practice (projects)"
  # - glightbox
