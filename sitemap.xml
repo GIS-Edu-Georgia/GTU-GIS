@@ -2,450 +2,210 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://gtu.qgis.ge/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/privacy/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Acknowledgments/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Another_staff/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Copyright_Disclaimer/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Exam/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Info/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Instructor/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Presentations/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Schedule/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Syllabus/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Textbooks/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Videos/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/test/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Software/GoogleEarth/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/GISC_SD/Software/QGIS/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Acknowledgments/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Another_staff/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Copyright_Disclaimer/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Exam/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Help/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Info/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Instructor/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Presentations/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Quiz/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Schedule/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Syllabus/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Textbooks/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Videos/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Certification/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_1/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_2/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_3/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_4/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_5/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Certification/Meeting_6/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Digitization/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Digitization1/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/GPS/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Geodatabase/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Georeference/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Map_composition/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/OGC_WEB/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Selection/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Terrain_analysis/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/Topology/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Lab/WEB_GIS/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Software/Geoserver/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Software/GoogleEarth/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Software/QGIS/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/CAD/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Computer_Requirements/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/GPS_SJ/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/GeoNetwork/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/GeoNode/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Geodatabase/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Geojson_formats/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Georeferencing/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Map_composition_theory/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Path/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Project_file/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/QML_SLD/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Raster/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Save_vector_layer/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Scratch_layer/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Shapefile/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Terrain/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Theory/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/WEB_Services/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Win_ENV/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/XML/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/geoserver_requests/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Geodatabase/Apache_parquet/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Geodatabase/GeodatabaseVS/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Google/Google_formats/</loc>
-         <lastmod>2026-10-12</lastmod>
-    </url>
-    <url>
-         <loc>https://gtu.qgis.ge/GIS_SKA/Theory/Google/Placemark_altitudes/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Acknowledgments/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Another_staff/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Copyright_Disclaimer/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Exam/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Info/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Instructor/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Presentations/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Schedule/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Syllabus/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Textbooks/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Videos/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/DEM_TIN/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Digitization/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/GPS/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Geodatabase/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Georeference/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Hydrological_analysis/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_11/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_12/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_13/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_14/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_15/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_6/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_9/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Terrain_analysis/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Topology/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Software/ArcGIS/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Software/GoogleEarth/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Datum/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Geodatabase/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Georeferencing/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Map_composition/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Raster/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_1/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_2/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://gtu.qgis.ge/Quiz/</loc>
-         <lastmod>2026-10-12</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
 </urlset>
