@@ -121,6 +121,74 @@
          <lastmod>2026-12-07</lastmod>
     </url>
     <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clipping/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clustering/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/contours/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/geometry_algorithms/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/graph_algorithms/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/grids_hex/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/interpolation/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/lod_frustum/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/practice/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/quadtree/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/s2_h3/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/spatial_indexes/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tiles_xyz/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tin_delaunay/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/viewshed/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/voronoi/</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Datum/</loc>
          <lastmod>2026-12-07</lastmod>
     </url>
