@@ -1,69 +1,36 @@
-# Welcome to the **GTU GIS Material website**
+# GTU GIS: course materials
 
-Welcome to the official website for the **Georgian Technical University (GTU) GIS** courses. Here, you’ll find everything you need to know about Geographic Information Systems (GIS) education across various faculties.
+Geographic Information Systems (**GIS**) course materials of the **Georgian Technical University (GTU)**: lectures, labs, presentations and quizzes. The site is available in Georgian and English (use the language switcher in the header).
 
+## 🚀 Where to start
 
-### 🌍 **GIS Courses in Various Faculties**
-We offer GIS courses across several faculties, including: <Br>
-- **Faculty of Informatics and Control Systems | ICS - GIS**  <Br>
+- **[ICS - GIS](ICS_GIS/Syllabus.md)**: the English-taught *GIS Fundamentals* course of the Faculty of Informatics and Control Systems: [syllabus](ICS_GIS/Syllabus.md), [schedule](ICS_GIS/Schedule.md), [theory](ICS_GIS/Theory/Topic_1.md), [labs](ICS_GIS/Lab/Digitization.md) and [exams](ICS_GIS/Exam.md).
+- **[Spatial algorithms](ICS_GIS/Spatial_algorithms/index.md)**: how GIS works under the hood: Quadtree, tiles, TIN, Voronoi, interpolation, graphs. With interactive demos and Python code.
+- **[Quizzes](Quiz/index.md)**: test your knowledge. Results are stored only in your browser.
 
+## 🎓 Software and tools
 
-### 🎓 **GIS Software and Tools**
-Our students are equipped with the latest tools in GIS technology, including: <Br>
-- **QGIS** <Br>
-- **Google Earth PRO** <Br>
-- **GeoLibre** ([geolibre.app](https://geolibre.app/)) <Br>
-- **ArcGIS Pro** <Br>
-- **Geospatial Data Visualization Tools** <Br>
+- **ArcGIS Pro**: the main software for the labs
+- **QGIS**: open-source GIS
+- **Google Earth Pro**
+- **GeoLibre** ([geolibre.app](https://geolibre.app/))
 
----
+## 📚 Open documentation
 
-## 🔍 **Our Courses**
+Open GIS documentation (QGIS, PyQGIS, Python, Linux, personal data protection and more), mostly in Georgian, lives on a separate site: **[osdoc.qgis.ge](https://osdoc.qgis.ge/)**. The GIS SKA materials are there too.
 
-We offer both theoretical and hands-on courses to build a strong foundation in GIS. Some of the key topics covered include:
-- Introduction to GIS
-- Data Modeling and Analysis
-- Spatial Data Structures
-- GIS Applications in Urban Planning, Environmental Studies, and more!
+## 🤝 Contribute and feedback
 
----
+The site source is open: [on GitHub](https://github.com/GIS-Edu-Georgia/GTU-GIS). Found a mistake or have a suggestion? Open an issue or a pull request.
 
-## 🛠️ **Practical Experience**
-
-Our students have the opportunity to work with real-world GIS data and participate in various projects, preparing them for careers in:
-- Urban Planning
-- Environmental Management
-- Geographic Data Analysis
-- Cartography
-
----
-
-## 🌐 **Get Involved**
-We encourage all students to:
-- Participate in GIS workshops and seminars.
-- Join GIS student groups and clubs.
-- Collaborate on GIS-related research projects.
-
----
-
-## 📞 **Contact Us**
-
-For more information about our GIS programs, courses, or student activities, feel free to contact us:
+## 📞 Contact us
 
 - **Email**: [giorgi.kapanadze@gtu.ge](mailto:giorgi.kapanadze@gtu.ge)
 - **Phone**: +995 579320618
-- **Github**: [repo](https://github.com/ezdanapak/GTU-GIS)
-Stay connected and explore the world of GIS at **GTU**!
+- **GitHub**: [GIS-Edu-Georgia/GTU-GIS](https://github.com/GIS-Edu-Georgia/GTU-GIS)
 
----
+## 📱 Mobile apps
 
-## 📱 Mobile Apps
-
-- **Android:** [download the latest APK](https://github.com/ezdanapak/GTU-GIS/releases/latest) (GitHub Releases). Your phone may ask to allow installing from an unknown source.
+- **Android:** [download the latest APK](https://github.com/GIS-Edu-Georgia/GTU-GIS/releases/latest) (GitHub Releases). Your phone may ask to allow installing from an unknown source.
 - **iOS:** there is no separate app yet. Open the site in Safari and choose **Share → Add to Home Screen**; it opens like an app.
 - **Any device:** the site is installable (PWA). In Chrome or Edge choose **Install** in the address bar.
-
----
-
-> **Note:**  
-> For detailed course information, visit the individual faculty pages.
