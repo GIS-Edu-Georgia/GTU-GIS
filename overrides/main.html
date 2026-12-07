@@ -16,7 +16,7 @@
   <link rel="apple-touch-icon" href="{{ base_url }}/assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
-  <meta property="og:locale" content="ka_GE">
+  <meta property="og:locale" content="{{ 'en_US' if (i18n_page_locale is defined and i18n_page_locale == 'en') else 'ka_GE' }}">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ description }}">
   {% if page and page.canonical_url %}

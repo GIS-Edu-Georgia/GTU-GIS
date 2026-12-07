@@ -1,65 +1,48 @@
 🇬🇧 English | [🇬🇪 ქართული](README.ka.md)
 
-# Welcome to the **GTU GIS Material website**
+# GTU GIS: course materials website
 
-Welcome to the official website for the **Georgian Technical University (GTU) GIS** courses. Here, you’ll find everything you need to know about Geographic Information Systems (GIS) education across various faculties.
+Source of **[gtu.qgis.ge](https://gtu.qgis.ge/)**, the Geographic Information Systems (GIS) course materials of the **Georgian Technical University (GTU)**. The site is bilingual: Georgian at the root and English under [`/en/`](https://gtu.qgis.ge/en/).
 
-## What We Offer
+## What is here
 
-### 🌍 **GIS Courses in Various Faculties**
-We offer GIS courses across several faculties, including:
-- **Faculty of Informatics and Control Systems**
-- **GIS SKA** – GIS teaching for students (Georgian Cartographers Association)
-- **GISC SD** – GIS teaching at the Geo-Information Systems Center, under the Faculty of Mining Geology and Sustainable Mountain Development
+- **ICS - GIS**: the English-taught *GIS Fundamentals* course of the Faculty of Informatics and Control Systems (syllabus, schedule, theory, ArcGIS Pro labs, presentations, exams).
+- **Spatial algorithms**: Quadtree, spatial indexes, tiles, TIN/Voronoi, interpolation, clustering, graphs and more, with interactive demos and Python code (Georgian and English).
+- **Quizzes**: a bilingual self-study quiz (progress is stored only in your browser).
+- **Android app and PWA**: the site is installable as a PWA, and an Android WebView app lives in [`app/`](app/).
 
-### 🎓 **GIS Software and Tools**
-Our students are equipped with the latest tools in GIS technology, including: <Br>
-- **QGIS** <Br>
-- **Google Earth PRO** <Br>
-- **GeoLibre** ([geolibre.app](https://geolibre.app/)) <Br>
-- **ArcGIS Pro** <Br>
-- **Geospatial Data Visualization Tools** <Br>
+> The **GIS SKA** and **GISC - SD** materials are no longer part of this site. GIS SKA now lives in the open documentation at [osdoc.qgis.ge](https://osdoc.qgis.ge/GIS_SKA/); GISC - SD has been retired.
 
----
+## Repository layout
 
-## 🔍 **Our Courses**
+| Path | Content |
+|---|---|
+| `docs/` | Markdown sources. `page.md` is Georgian, `page.en.md` is the English version |
+| `docs/ICS_GIS/` | ICS - GIS course, including `Spatial_algorithms/` |
+| `docs/Quiz/` | Quiz page and question data |
+| `overrides/` | Material theme overrides |
+| `mkdocs.yml` | Site config, navigation and the i18n plugin |
+| `app/` | Flutter Android app |
 
-We offer both theoretical and hands-on courses to build a strong foundation in GIS. Some of the key topics covered include:
-- Introduction to GIS
-- Data Modeling and Analysis
-- Spatial Data Structures
-- GIS Applications in Urban Planning, Environmental Studies, and more!
+## Languages
 
----
+Translations use [`mkdocs-static-i18n`](https://github.com/ultrabug/mkdocs-static-i18n) with the *suffix* structure. To translate a page, add `name.en.md` next to `name.md`. Pages without an English file show the Georgian text under `/en/`. Navigation labels are translated in `mkdocs.yml` under `nav_translations`.
 
-## 🛠️ **Practical Experience**
+## Run locally
 
-Our students have the opportunity to work with real-world GIS data and participate in various projects, preparing them for careers in:
-- Urban Planning
-- Environmental Management
-- Geographic Data Analysis
-- Cartography
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
 
----
+`mkdocs build --strict` runs in CI on every push and pull request; `main` is published to GitHub Pages.
 
-## 🌐 **Get Involved**
-We encourage all students to:
-- Participate in GIS workshops and seminars.
-- Join GIS student groups and clubs.
-- Collaborate on GIS-related research projects.
+## Contributing
 
----
+Open a pull request against `main`. Keep Georgian and English versions of a page in sync where both exist.
 
-## 📞 **Contact Us**
-
-For more information about our GIS programs, courses, or student activities, feel free to contact us:
+## Contact
 
 - **Email**: [giorgi.kapanadze@gtu.ge](mailto:giorgi.kapanadze@gtu.ge)
 - **Phone**: +995 579320618
-- **Github**: [repo](https://ezdanapak.github.io/GTU-GIS/)
-Stay connected and explore the world of GIS at **GTU**!
-
----
-
-> **Note:**  
-> For detailed course information, check the [Course Catalogue](#) or visit the individual faculty pages.
+- **Site**: [gtu.qgis.ge](https://gtu.qgis.ge/)

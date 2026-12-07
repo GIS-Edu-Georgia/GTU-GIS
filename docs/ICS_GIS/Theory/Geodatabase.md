@@ -10,7 +10,7 @@ Overview of geospatial database formats:
 https://proceedings.esri.com/library/userconf/proc17/tech-workshops/tw_2585-349.pdf
 
 
-მონაცემების პირველწყაროების მცნება და გასწორება
+Understanding and correcting primary data sources
 ---
 
 2. Data management
