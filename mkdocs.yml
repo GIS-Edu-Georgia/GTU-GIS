@@ -194,6 +194,24 @@ nav:
       - Lab 13: ICS_GIS/Lab/Lab_13.md
       - Lab 14: ICS_GIS/Lab/Lab_14.md
       - Lab 15: ICS_GIS/Lab/Lab_15.md
+    - სივრცითი ალგორითმები:
+      - შესავალი: ICS_GIS/Spatial_algorithms/index.md
+      - Quadtree: ICS_GIS/Spatial_algorithms/quadtree.md
+      - LOD და Frustum culling: ICS_GIS/Spatial_algorithms/lod_frustum.md
+      - ტაილების პირამიდა (XYZ): ICS_GIS/Spatial_algorithms/tiles_xyz.md
+      - სივრცითი ინდექსები: ICS_GIS/Spatial_algorithms/spatial_indexes.md
+      - ბადეები (Z-order, Hilbert, H3): ICS_GIS/Spatial_algorithms/grids_hex.md
+      - გლობალური ბადეები (S2 და H3): ICS_GIS/Spatial_algorithms/s2_h3.md
+      - TIN და Delaunay: ICS_GIS/Spatial_algorithms/tin_delaunay.md
+      - Voronoi და Thiessen: ICS_GIS/Spatial_algorithms/voronoi.md
+      - ინტერპოლაცია (IDW, Kriging): ICS_GIS/Spatial_algorithms/interpolation.md
+      - კონტურები (Marching squares): ICS_GIS/Spatial_algorithms/contours.md
+      - ხილვადობა (Viewshed): ICS_GIS/Spatial_algorithms/viewshed.md
+      - კლასტერიზაცია (DBSCAN, k-means): ICS_GIS/Spatial_algorithms/clustering.md
+      - გეომეტრიული ალგორითმები: ICS_GIS/Spatial_algorithms/geometry_algorithms.md
+      - პოლიგონების გადაკვეთა (overlay): ICS_GIS/Spatial_algorithms/clipping.md
+      - გრაფები (Dijkstra, A*): ICS_GIS/Spatial_algorithms/graph_algorithms.md
+      - პრაქტიკა (პროექტები): ICS_GIS/Spatial_algorithms/practice.md
 
 use_directory_urls: true
 
