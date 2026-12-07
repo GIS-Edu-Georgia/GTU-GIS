@@ -1,223 +1,773 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-         <loc>https://gtu.qgis.ge/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/privacy/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/privacy/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/privacy/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Acknowledgments/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Acknowledgments/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Acknowledgments/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Acknowledgments/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Another_staff/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Another_staff/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Another_staff/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Another_staff/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Copyright_Disclaimer/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Copyright_Disclaimer/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Copyright_Disclaimer/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Copyright_Disclaimer/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Exam/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Exam/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Exam/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Exam/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Info/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Info/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Info/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Info/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Instructor/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Instructor/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Instructor/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Instructor/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Presentations/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Presentations/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Presentations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Presentations/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Schedule/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Schedule/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Schedule/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Schedule/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Syllabus/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Syllabus/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Syllabus/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Syllabus/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Textbooks/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Textbooks/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Textbooks/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Textbooks/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Videos/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Videos/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Videos/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Videos/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/DEM_TIN/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/DEM_TIN/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/DEM_TIN/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/DEM_TIN/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Digitization/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Digitization/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Digitization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Digitization/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/GPS/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/GPS/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/GPS/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/GPS/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Geodatabase/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Geodatabase/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Geodatabase/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Geodatabase/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Georeference/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Georeference/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Georeference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Georeference/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Hydrological_analysis/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Hydrological_analysis/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Hydrological_analysis/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Hydrological_analysis/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_11/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_11/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_11/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_11/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_12/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_12/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_12/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_12/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_13/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_13/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_13/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_13/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_14/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_14/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_14/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_14/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_15/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_15/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_15/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_15/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_6/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_6/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_6/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_9/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Lab_9/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_9/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_9/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Terrain_analysis/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Terrain_analysis/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Terrain_analysis/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Terrain_analysis/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Topology/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Lab/Topology/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Topology/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Topology/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Software/ArcGIS/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Software/ArcGIS/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Software/ArcGIS/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Software/ArcGIS/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Software/GoogleEarth/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Software/GoogleEarth/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Software/GoogleEarth/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Software/GoogleEarth/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clipping/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clipping/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clipping/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clipping/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clustering/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clustering/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clustering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clustering/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/contours/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/contours/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/contours/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/contours/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/geometry_algorithms/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/geometry_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/geometry_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/geometry_algorithms/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/graph_algorithms/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/graph_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/graph_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/graph_algorithms/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/grids_hex/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/grids_hex/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/grids_hex/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/grids_hex/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/interpolation/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/interpolation/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/interpolation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/interpolation/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/lod_frustum/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/lod_frustum/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/lod_frustum/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/lod_frustum/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/practice/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/practice/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/practice/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/practice/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/quadtree/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/quadtree/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/quadtree/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/quadtree/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/s2_h3/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/s2_h3/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/s2_h3/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/s2_h3/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/spatial_indexes/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/spatial_indexes/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/spatial_indexes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/spatial_indexes/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tiles_xyz/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tiles_xyz/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tiles_xyz/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tiles_xyz/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tin_delaunay/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tin_delaunay/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tin_delaunay/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tin_delaunay/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/viewshed/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/viewshed/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/viewshed/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/viewshed/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/voronoi/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/voronoi/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/voronoi/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/voronoi/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Datum/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Datum/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Datum/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Datum/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Geodatabase/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Geodatabase/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Geodatabase/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Geodatabase/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Georeferencing/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Georeferencing/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Georeferencing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Georeferencing/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Map_composition/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Map_composition/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Map_composition/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Map_composition/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Raster/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Raster/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Raster/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Raster/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_1/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_1/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Topic_1/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_1/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_2/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/ICS_GIS/Theory/Topic_2/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Topic_2/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_2/"/>
     </url>
     <url>
-         <loc>https://gtu.qgis.ge/Quiz/</loc>
-         <lastmod>2026-12-07</lastmod>
+        <loc>https://gtu.qgis.ge/Quiz/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/Quiz/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/Quiz/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/privacy/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/privacy/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Acknowledgments/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Acknowledgments/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Acknowledgments/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Another_staff/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Another_staff/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Another_staff/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Copyright_Disclaimer/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Copyright_Disclaimer/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Copyright_Disclaimer/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Exam/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Exam/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Exam/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Info/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Info/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Info/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Instructor/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Instructor/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Instructor/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Presentations/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Presentations/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Presentations/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Schedule/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Schedule/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Schedule/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Syllabus/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Syllabus/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Syllabus/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Textbooks/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Textbooks/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Textbooks/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Videos/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Videos/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Videos/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/DEM_TIN/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/DEM_TIN/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/DEM_TIN/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Digitization/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Digitization/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Digitization/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/GPS/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/GPS/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/GPS/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Geodatabase/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Geodatabase/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Geodatabase/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Georeference/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Georeference/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Georeference/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Hydrological_analysis/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Hydrological_analysis/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Hydrological_analysis/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_11/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_11/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_11/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_12/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_12/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_12/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_13/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_13/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_13/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_14/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_14/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_14/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_15/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_15/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_15/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_6/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_6/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_6/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_9/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Lab_9/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Lab_9/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Terrain_analysis/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Terrain_analysis/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Terrain_analysis/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Lab/Topology/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Lab/Topology/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Lab/Topology/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Software/ArcGIS/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Software/ArcGIS/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Software/ArcGIS/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Software/GoogleEarth/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Software/GoogleEarth/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Software/GoogleEarth/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clipping/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clipping/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clipping/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clustering/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/clustering/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/clustering/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/contours/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/contours/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/contours/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/geometry_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/geometry_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/geometry_algorithms/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/graph_algorithms/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/graph_algorithms/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/graph_algorithms/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/grids_hex/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/grids_hex/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/grids_hex/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/interpolation/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/interpolation/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/interpolation/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/lod_frustum/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/lod_frustum/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/lod_frustum/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/practice/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/practice/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/practice/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/quadtree/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/quadtree/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/quadtree/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/s2_h3/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/s2_h3/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/s2_h3/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/spatial_indexes/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/spatial_indexes/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/spatial_indexes/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tiles_xyz/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tiles_xyz/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tiles_xyz/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tin_delaunay/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/tin_delaunay/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/tin_delaunay/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/viewshed/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/viewshed/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/viewshed/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/voronoi/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Spatial_algorithms/voronoi/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Spatial_algorithms/voronoi/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Datum/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Datum/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Datum/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Geodatabase/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Geodatabase/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Geodatabase/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Georeferencing/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Georeferencing/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Georeferencing/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Map_composition/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Map_composition/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Map_composition/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Raster/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Raster/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Raster/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_1/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_1/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Topic_1/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_2/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/ICS_GIS/Theory/Topic_2/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/ICS_GIS/Theory/Topic_2/"/>
+    </url>
+    <url>
+        <loc>https://gtu.qgis.ge/en/Quiz/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gtu.qgis.ge/en/Quiz/"/>
+        <xhtml:link rel="alternate" hreflang="ka" href="https://gtu.qgis.ge/Quiz/"/>
     </url>
 </urlset>

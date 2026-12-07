@@ -1,12 +1,12 @@
 
 <!doctype html>
-<html lang="ka" class="no-js">
+<html lang="en" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="საქართველოს ტექნიკური უნივერსიტეტის GIS კურსების მასალები: ლექციები, ლაბორატორიული სამუშაოები, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
+        <meta name="description" content="Georgian Technical University GIS course materials: lectures, lab work, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
       
       
         <meta name="author" content="Giorgi Kapanadze">
@@ -15,6 +15,10 @@
       
       
       
+        
+          <link rel="alternate" href="/Quiz/" hreflang="ka">
+        
+          <link rel="alternate" href="/en/Quiz/" hreflang="en">
         
       
       
@@ -151,11 +155,11 @@
   <meta property="og:site_name" content="GTU GIS">
   <meta property="og:locale" content="ka_GE">
   <meta property="og:title" content="GTU GIS">
-  <meta property="og:description" content="საქართველოს ტექნიკური უნივერსიტეტის GIS კურსების მასალები: ლექციები, ლაბორატორიული სამუშაოები, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
+  <meta property="og:description" content="Georgian Technical University GIS course materials: lectures, lab work, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
   
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="GTU GIS">
-  <meta name="twitter:description" content="საქართველოს ტექნიკური უნივერსიტეტის GIS კურსების მასალები: ლექციები, ლაბორატორიული სამუშაოები, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
+  <meta name="twitter:description" content="Georgian Technical University GIS course materials: lectures, lab work, QGIS, ArcGIS Pro, Google Earth, GeoLibre.">
 
   </head>
   
@@ -187,7 +191,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="/." title="GTU GIS" class="md-header__button md-logo" aria-label="GTU GIS" data-md-component="logo">
+    <a href="/en/" title="GTU GIS" class="md-header__button md-logo" aria-label="GTU GIS" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg>
@@ -244,6 +248,32 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/Quiz/" hreflang="ka" class="md-select__link">
+              ქართული
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/en/Quiz/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
     
       
       
@@ -255,21 +285,21 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="ძებნა" placeholder="ძებნა" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="ძებნა">
+      <nav class="md-search__options" aria-label="Search">
         
-          <a href="javascript:void(0)" class="md-search__icon md-icon" title="გაზიარება" aria-label="გაზიარება" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
             
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
           </a>
         
-        <button type="reset" class="md-search__icon md-icon" title="გასუფთავება" aria-label="გასუფთავება" tabindex="-1">
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -294,7 +324,7 @@
     
     
       <div class="md-header__source">
-        <a href="https://github.com/ezdanapak/GTU-GIS" title="საცავში გადასვლა" class="md-source" data-md-component="source">
+        <a href="https://github.com/ezdanapak/GTU-GIS" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
@@ -328,9 +358,9 @@
 
 
 
-<nav class="md-nav md-nav--primary" aria-label="ნავიგაცია" data-md-level="0">
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="/." title="GTU GIS" class="md-nav__button md-logo" aria-label="GTU GIS" data-md-component="logo">
+    <a href="/en/" title="GTU GIS" class="md-nav__button md-logo" aria-label="GTU GIS" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg>
@@ -340,7 +370,7 @@
   </label>
   
     <div class="md-nav__source">
-      <a href="https://github.com/ezdanapak/GTU-GIS" title="საცავში გადასვლა" class="md-source" data-md-component="source">
+      <a href="https://github.com/ezdanapak/GTU-GIS" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
@@ -360,14 +390,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/." class="md-nav__link">
+      <a href="/en/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    მთავარი
+    Home
   
 
     
@@ -387,14 +417,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/Quiz/" class="md-nav__link">
+      <a href="/en/Quiz/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ქვიზები
+    Quizzes
   
 
     
@@ -544,7 +574,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Instructor/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Instructor/" class="md-nav__link">
         
   
   
@@ -572,7 +602,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Syllabus/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Syllabus/" class="md-nav__link">
         
   
   
@@ -600,7 +630,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Schedule/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Schedule/" class="md-nav__link">
         
   
   
@@ -628,7 +658,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Textbooks/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Textbooks/" class="md-nav__link">
         
   
   
@@ -656,7 +686,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Videos/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Videos/" class="md-nav__link">
         
   
   
@@ -684,7 +714,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Acknowledgments/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Acknowledgments/" class="md-nav__link">
         
   
   
@@ -712,7 +742,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Info/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Info/" class="md-nav__link">
         
   
   
@@ -740,7 +770,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Another_staff/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Another_staff/" class="md-nav__link">
         
   
   
@@ -768,7 +798,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Presentations/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Presentations/" class="md-nav__link">
         
   
   
@@ -796,7 +826,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Copyright_Disclaimer/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Copyright_Disclaimer/" class="md-nav__link">
         
   
   
@@ -824,7 +854,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Exam/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Exam/" class="md-nav__link">
         
   
   
@@ -913,7 +943,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Software/ArcGIS/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Software/ArcGIS/" class="md-nav__link">
         
   
   
@@ -941,7 +971,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Software/GoogleEarth/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Software/GoogleEarth/" class="md-nav__link">
         
   
   
@@ -1040,7 +1070,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Topic_1/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Topic_1/" class="md-nav__link">
         
   
   
@@ -1068,7 +1098,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Topic_2/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Topic_2/" class="md-nav__link">
         
   
   
@@ -1096,7 +1126,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Map_composition/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Map_composition/" class="md-nav__link">
         
   
   
@@ -1124,7 +1154,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Geodatabase/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Geodatabase/" class="md-nav__link">
         
   
   
@@ -1152,7 +1182,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Raster/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Raster/" class="md-nav__link">
         
   
   
@@ -1180,7 +1210,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Datum/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Datum/" class="md-nav__link">
         
   
   
@@ -1208,7 +1238,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Theory/Georeferencing/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Theory/Georeferencing/" class="md-nav__link">
         
   
   
@@ -1323,7 +1353,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Digitization/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Digitization/" class="md-nav__link">
         
   
   
@@ -1351,7 +1381,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/GPS/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/GPS/" class="md-nav__link">
         
   
   
@@ -1379,7 +1409,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Topology/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Topology/" class="md-nav__link">
         
   
   
@@ -1407,7 +1437,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/DEM_TIN/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/DEM_TIN/" class="md-nav__link">
         
   
   
@@ -1435,7 +1465,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Geodatabase/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Geodatabase/" class="md-nav__link">
         
   
   
@@ -1463,7 +1493,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_6/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_6/" class="md-nav__link">
         
   
   
@@ -1491,7 +1521,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Terrain_analysis/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Terrain_analysis/" class="md-nav__link">
         
   
   
@@ -1519,7 +1549,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Georeference/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Georeference/" class="md-nav__link">
         
   
   
@@ -1547,7 +1577,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_9/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_9/" class="md-nav__link">
         
   
   
@@ -1575,7 +1605,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Hydrological_analysis/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Hydrological_analysis/" class="md-nav__link">
         
   
   
@@ -1603,7 +1633,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_11/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_11/" class="md-nav__link">
         
   
   
@@ -1631,7 +1661,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_12/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_12/" class="md-nav__link">
         
   
   
@@ -1659,7 +1689,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_13/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_13/" class="md-nav__link">
         
   
   
@@ -1687,7 +1717,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_14/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_14/" class="md-nav__link">
         
   
   
@@ -1715,7 +1745,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Lab/Lab_15/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Lab/Lab_15/" class="md-nav__link">
         
   
   
@@ -1801,14 +1831,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/ICS_GIS/Spatial_algorithms/" class="md-nav__link ">
+            <a href="/en/ICS_GIS/Spatial_algorithms/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    სივრცითი ალგორითმები
+    Spatial algorithms
   
 
     
@@ -1830,7 +1860,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    სივრცითი ალგორითმები
+    Spatial algorithms
   
 
           </label>
@@ -1845,7 +1875,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/quadtree/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/quadtree/" class="md-nav__link">
         
   
   
@@ -1873,14 +1903,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/lod_frustum/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/lod_frustum/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LOD და Frustum culling
+    LOD and frustum culling
   
 
     
@@ -1901,14 +1931,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/tiles_xyz/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/tiles_xyz/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ტაილების პირამიდა (XYZ)
+    Tile pyramid (XYZ)
   
 
     
@@ -1929,14 +1959,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/spatial_indexes/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/spatial_indexes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    სივრცითი ინდექსები
+    Spatial indexes
   
 
     
@@ -1957,14 +1987,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/grids_hex/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/grids_hex/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ბადეები (Z-order, Hilbert, H3)
+    Grids (Z-order, Hilbert, H3)
   
 
     
@@ -1985,14 +2015,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/s2_h3/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/s2_h3/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    გლობალური ბადეები (S2 და H3)
+    Global grids (S2 and H3)
   
 
     
@@ -2013,14 +2043,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/tin_delaunay/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/tin_delaunay/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    TIN და Delaunay
+    TIN and Delaunay
   
 
     
@@ -2041,14 +2071,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/voronoi/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/voronoi/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Voronoi და Thiessen
+    Voronoi and Thiessen
   
 
     
@@ -2069,14 +2099,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/interpolation/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/interpolation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ინტერპოლაცია (IDW, Kriging)
+    Interpolation (IDW, Kriging)
   
 
     
@@ -2097,14 +2127,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/contours/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/contours/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    კონტურები (Marching squares)
+    Contours (marching squares)
   
 
     
@@ -2125,14 +2155,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/viewshed/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/viewshed/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ხილვადობა (Viewshed)
+    Viewshed
   
 
     
@@ -2153,14 +2183,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/clustering/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/clustering/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    კლასტერიზაცია (DBSCAN, k-means)
+    Clustering (DBSCAN, k-means)
   
 
     
@@ -2181,14 +2211,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/geometry_algorithms/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/geometry_algorithms/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    გეომეტრიული ალგორითმები
+    Geometry algorithms
   
 
     
@@ -2209,14 +2239,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/clipping/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/clipping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    პოლიგონების გადაკვეთა (overlay)
+    Polygon overlay
   
 
     
@@ -2237,14 +2267,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/graph_algorithms/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/graph_algorithms/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    გრაფები (Dijkstra, A*)
+    Graphs (Dijkstra, A*)
   
 
     
@@ -2265,14 +2295,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/ICS_GIS/Spatial_algorithms/practice/" class="md-nav__link">
+      <a href="/en/ICS_GIS/Spatial_algorithms/practice/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    პრაქტიკა (პროექტები)
+    Practice (projects)
   
 
     
@@ -2314,7 +2344,7 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="სარჩევი">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
   
@@ -2350,7 +2380,7 @@
           <button type="button" class="md-top md-icon" data-md-component="top" hidden>
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
-  თავფურცელზე დაბრუნება
+  Back to top
 </button>
         
       </main>
@@ -2364,7 +2394,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2026 Giorgi Kapanadze · <a href="https://gtu.qgis.ge/privacy/">კონფიდენციალურობა</a>
+      Copyright &copy; 2026 Giorgi Kapanadze · <a href="https://gtu.qgis.ge/privacy/">კონფიდენციალურობა</a> · <a href="https://gtu.qgis.ge/en/privacy/">Privacy</a>
     </div>
   
   
@@ -2382,7 +2412,7 @@
     
     
     
-    <a href="https://leqtori.gtu.ge/2026__2027/I/B/info" target="_blank" rel="noopener" title="ლექტორი — leqtori.gtu.ge" class="md-social__link">
+    <a href="https://leqtori.gtu.ge/2026__2027/I/B/info" target="_blank" rel="noopener" title="Lecturer portal — leqtori.gtu.ge" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M128 96c0-35.3 28.7-64 64-64h352c35.3 0 64 28.7 64 64v240h-96v-16c0-17.7-14.3-32-32-32h-64c-17.7 0-32 14.3-32 32v16H254.9c10.9-18.8 17.1-40.7 17.1-64 0-70.7-57.3-128-128-128-5.4 0-10.8.3-16 1zm205 352c-5.1-24.2-16.3-46.1-32.1-64H608c0 35.3-28.7 64-64 64zM64 272a80 80 0 1 1 160 0 80 80 0 1 1-160 0M0 480c0-53 43-96 96-96h96c53 0 96 43 96 96 0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32"/></svg>
     </a>
   
@@ -2390,7 +2420,7 @@
     
     
     
-    <a href="https://elearning.gtu.ge/" target="_blank" rel="noopener" title="ელექტრონული სწავლება — elearning.gtu.ge" class="md-social__link">
+    <a href="https://elearning.gtu.ge/" target="_blank" rel="noopener" title="E-learning — elearning.gtu.ge" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="m48 195.8 209.2 86.1c9.8 4 20.2 6.1 30.8 6.1s21-2.1 30.8-6.1l242.4-99.8c9-3.7 14.8-12.4 14.8-22.1s-5.8-18.4-14.8-22.1L318.8 38.1c-9.8-4-20.2-6.1-30.8-6.1s-21 2.1-30.8 6.1L14.8 137.9C5.8 141.6 0 150.3 0 160v296c0 13.3 10.7 24 24 24s24-10.7 24-24zm48 71.7V384c0 53 86 96 192 96s192-43 192-96V267.4l-142.9 58.9c-15.6 6.4-32.2 9.7-49.1 9.7s-33.5-3.3-49.1-9.7L96 267.4z"/></svg>
     </a>
   
@@ -2406,7 +2436,7 @@
     
     
     
-    <a href="https://viciadmin.gtu.ge/login/login" target="_blank" rel="noopener" title="VICI ადმინისტრატორი — viciadmin.gtu.ge" class="md-social__link">
+    <a href="https://viciadmin.gtu.ge/login/login" target="_blank" rel="noopener" title="VICI administrator — viciadmin.gtu.ge" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256.5 8a120 120 0 1 1 0 240 120 120 0 1 1 0-240m-29.8 296h60.9c-12.9 26.8-7.8 58.2 11.5 79.5-20.2 22.3-24.8 55.8-9.4 83.4l22.5 40.4c.9 1.6 1.9 3.2 2.9 4.7h-237c-16.4 0-29.7-13.3-29.7-29.7 0-98.5 79.8-178.3 178.3-178.3m205.9-56.4c0-13.3 10.7-24 24-24h48c13.3 0 24 10.7 24 24v6.1c0 18.9 24.1 32.8 40.5 23.4l5-2.9c11.6-6.7 26.5-2.6 33 9.1l22.4 40.2c6.2 11.2 2.6 25.2-8.2 32l-4.7 2.9c-16.2 10.1-16.2 39.9 0 50.1l4.6 2.9c10.8 6.8 14.5 20.8 8.3 32L607 483.8c-6.5 11.7-21.4 15.9-33 9.1l-4.9-2.9c-16.4-9.5-40.5 4.5-40.5 23.4v6.1c0 13.3-10.7 24-24 24h-48c-13.3 0-24-10.7-24-24v-5.9c0-19-24.2-33-40.7-23.5l-4.8 2.8c-11.6 6.7-26.4 2.6-33-9.1l-22.6-40.4c-6.2-11.2-2.6-25.3 8.3-32.1l4.4-2.7c16.3-10.1 16.3-40.1 0-50.2l-4.5-2.8c-10.9-6.8-14.5-20.9-8.3-32.1l22.5-40.3c6.5-11.7 21.4-15.8 32.9-9.1l4.8 2.8c16.5 9.5 40.7-4.5 40.7-23.5v-5.9zm99.9 136.2a52 52 0 1 0-104 0 52 52 0 1 0 104 0"/></svg>
     </a>
   
@@ -2414,7 +2444,7 @@
     
     
     
-    <a href="https://qgis.ge/" target="_blank" rel="noopener" title="QGIS.ge — ვებსაიტი" class="md-social__link">
+    <a href="https://qgis.ge/" target="_blank" rel="noopener" title="QGIS.ge — website" class="md-social__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
     </a>
   
@@ -2461,8 +2491,6 @@
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
     
       <div class="md-consent" data-md-component="consent" id="__consent" hidden>
         <div class="md-consent__overlay"></div>
@@ -2471,13 +2499,32 @@
             
 
 
+  
+
 
 <h4>Cookies</h4>
-<p>ვიყენებთ cookie-ებს ანონიმური სტატისტიკისთვის (Google Analytics), რომ გავიგოთ, რომელი მასალებია სასარგებლო. დეტალები იხილე <a href="https://gtu.qgis.ge/privacy/">კონფიდენციალურობის პოლიტიკაში</a>. თანხმობის გარეშე ანალიტიკა არ ირთვება.</p>
+<p>We use cookies for anonymous statistics (Google Analytics) to learn which materials are useful. See the <a href="https://gtu.qgis.ge/en/privacy/">privacy policy</a>. Analytics stays off unless you consent.</p>
 <input class="md-toggle" type="checkbox" id="__settings" >
 <div class="md-consent__settings">
   <ul class="task-list">
     
+    
+      
+        
+  
+  
+    
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
     
     
       
@@ -2498,43 +2545,20 @@
       
     
     
-      
-        
-  
-  
-    
-    
-  
-  <li class="task-list-item">
-    <label class="task-list-control">
-      <input type="checkbox" name="analytics" checked>
-      <span class="task-list-indicator"></span>
-      Google Analytics
-    </label>
-  </li>
-
-      
-    
   </ul>
 </div>
 <div class="md-consent__controls">
   
     
-      <button class="md-button md-button--primary">დათანხმება</button>
+      <button class="md-button md-button--primary">Accept</button>
     
     
     
   
     
     
-      <button type="reset" class="md-button md-button--primary">უარყოფა</button>
     
-    
-  
-    
-    
-    
-      <label class="md-button" for="__settings">პარამეტრების მართვა</label>
+      <label class="md-button" for="__settings">Manage settings</label>
     
   
 </div>
@@ -2546,7 +2570,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "/", "features": ["navigation.footer", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "navigation.path", "navigation.indexes", "navigation.top", "toc.follow", "search.highlight", "search.share", "search.suggest", "content.action.edit", "content.code.copy", "content.code.annotate", "content.tooltips"], "search": "/assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u10d9\u10dd\u10de\u10d8\u10e0\u10d4\u10d1\u10e3\u10da\u10d8\u10d0", "clipboard.copy": "\u10d9\u10dd\u10de\u10d8\u10e0\u10d4\u10d1\u10d0", "search.result.more.one": "\u10d9\u10d8\u10d3\u10d4\u10d5 1 \u10d0\u10db \u10d2\u10d5\u10d4\u10e0\u10d3\u10d6\u10d4", "search.result.more.other": "\u10d9\u10d8\u10d3\u10d4\u10d5 # \u10d0\u10db \u10d2\u10d5\u10d4\u10e0\u10d3\u10d6\u10d4", "search.result.none": "\u10d3\u10dd\u10d9\u10e3\u10db\u10d4\u10dc\u10e2\u10d8 \u10d5\u10d4\u10e0 \u10db\u10dd\u10d8\u10eb\u10d4\u10d1\u10dc\u10d0", "search.result.one": "\u10db\u10dd\u10d8\u10eb\u10d4\u10d1\u10dc\u10d0 1 \u10d3\u10dd\u10d9\u10e3\u10db\u10d4\u10dc\u10e2\u10d8", "search.result.other": "\u10db\u10dd\u10d8\u10eb\u10d4\u10d1\u10dc\u10d0 # \u10d3\u10dd\u10d9\u10e3\u10db\u10d4\u10dc\u10e2\u10d8", "search.result.placeholder": "\u10e9\u10d0\u10ec\u10d4\u10e0\u10d4 \u10eb\u10d4\u10d1\u10dc\u10d8\u10e1 \u10d3\u10d0\u10e1\u10d0\u10ec\u10e7\u10d4\u10d1\u10d0\u10d3", "search.result.term.missing": "Missing", "select.version": "\u10d5\u10d4\u10e0\u10e1\u10d8\u10d8\u10e1 \u10d0\u10e0\u10e9\u10d4\u10d5\u10d0"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "/", "features": ["navigation.footer", "navigation.tracking", "navigation.path", "navigation.indexes", "navigation.top", "toc.follow", "search.highlight", "search.share", "search.suggest", "content.action.edit", "content.code.copy", "content.code.annotate", "content.tooltips"], "search": "/assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="/assets/javascripts/bundle.a5f9d56c.min.js"></script>

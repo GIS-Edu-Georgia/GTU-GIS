@@ -38,7 +38,7 @@
   var S, root, SUBJECTS, view;
 
   function loadState() {
-    var d = { lang: "ka", shuffle: true, exam: false, progress: {}, session: null };
+    var d = { lang: (document.documentElement.lang || "ka").slice(0, 2) === "en" ? "en" : "ka", shuffle: true, exam: false, progress: {}, session: null };
     try { return Object.assign(d, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { return d; }
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
