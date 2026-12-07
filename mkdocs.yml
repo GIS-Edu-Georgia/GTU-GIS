@@ -156,6 +156,7 @@ nav:
     - About:
       - Instructor: ICS_GIS/Instructor.md
       - Syllabus: ICS_GIS/Syllabus.md
+      - Open-source syllabus: ICS_GIS/Syllabus_OS.md
       - Schedule: ICS_GIS/Schedule.md
       - Textbooks: ICS_GIS/Textbooks.md
       - Videos: ICS_GIS/Videos.md
